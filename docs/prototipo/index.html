@@ -1,0 +1,149 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyHandGym · Prototipo de baja fidelidad</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#eee;margin:0;padding:16px;color:#111}
+h1{font-size:20px} p.n{max-width:760px}
+.grid{display:flex;flex-wrap:wrap;gap:16px}
+.ph{width:230px;background:#fff;border:2px solid #333;border-radius:18px;padding:10px}
+.ph h2{font-size:13px;margin:0 0 2px} .ph small{color:#555}
+.box{border:1px dashed #666;margin:5px 0;padding:6px;font-size:12px;border-radius:4px;background:#fafafa}
+.tabs{border-top:2px solid #333;margin-top:8px;padding-top:4px;font-size:11px;text-align:center}
+</style></head><body>
+<h1>MyHandGym · Prototipo de baja fidelidad (18 pantallas + S19)</h1>
+<p class="n">Wireframes solo de estructura y contenido; el diseño final usa naranja, negro y burgundy (ver 03-diseno.md). Navegación: pila de autenticación (S01 a S04) y pestañas Inicio · Clases · Reservas · Perfil (S05 a S08); detalles S09 a S18.</p>
+<div class="grid">
+<div class="ph"><h2>S01 · Bienvenida</h2><small>HU-01, 02</small>
+<div class="box">[Logo MyHandGym]</div>
+<div class="box">Paga solo por lo que usas</div>
+<div class="box">[ Crear cuenta ]</div>
+<div class="box">[ Iniciar sesión ]</div>
+<div class="box">Términos · Privacidad</div>
+</div>
+<div class="ph"><h2>S02 · Crear cuenta</h2><small>HU-01, 15</small>
+<div class="box">Nombre [_______]</div>
+<div class="box">Correo [_______]</div>
+<div class="box">Contraseña [_______]</div>
+<div class="box">Reglas: 8+ caracteres, letra y número</div>
+<div class="box">[ ] Acepto Términos y Privacidad (enlaces)</div>
+<div class="box">[ Registrarme ]</div>
+<div class="box">Estados: error de correo repetido, sin conexión</div>
+</div>
+<div class="ph"><h2>S03 · Iniciar sesión</h2><small>HU-02</small>
+<div class="box">Correo [_______]</div>
+<div class="box">Contraseña [_______]</div>
+<div class="box">[ Entrar ]</div>
+<div class="box">¿Olvidaste tu contraseña? →</div>
+<div class="box">Error: Correo o contraseña incorrectos</div>
+</div>
+<div class="ph"><h2>S04 · Olvidé mi contraseña (Should)</h2><small>HU-04</small>
+<div class="box">Correo [_______]</div>
+<div class="box">[ Enviar enlace ]</div>
+<div class="box">Mensaje: Si el correo existe, enviamos un enlace</div>
+</div>
+<div class="ph"><h2>S05 · Inicio</h2><small>HU-07, 12</small>
+<div class="box">Hola, Nombre   🔔  Saldo: 12 cr</div>
+<div class="box">Aviso: 5 créditos vencen el 20 dic</div>
+<div class="box">Sugerencias  [Recomendado por IA]</div>
+<div class="box">[img] Pilates mar 19:00 · 1 cr</div>
+<div class="box">     porque sueles ir a Pilates los martes</div>
+<div class="box">[img] Zumba mié 18:00 · 1 cr</div>
+<div class="box">Plan B: Populares esta semana</div>
+<div class="tabs">Inicio · Clases · Reservas · Perfil</div>
+</div>
+<div class="ph"><h2>S06 · Clases</h2><small>HU-05</small>
+<div class="box">Filtro: Todas | Aeróbicos | Pilates | Zumba ...</div>
+<div class="box">Hoy | Mañana | Mié | Jue ...</div>
+<div class="box">[img] Ciclismo indoor 07:00 · 2 cr · 3 cupos</div>
+<div class="box">[img] Pilates 09:00 · 1 cr · Llena</div>
+<div class="box">Vacío: No hay clases con este filtro</div>
+<div class="tabs">Inicio · Clases · Reservas · Perfil</div>
+</div>
+<div class="ph"><h2>S07 · Mis reservas</h2><small>HU-11</small>
+<div class="box">Próximas | Historial</div>
+<div class="box">Pilates · mar 19:00 · QR →</div>
+<div class="box">Zumba · mié 18:00 · QR →</div>
+<div class="box">Vacío: Aún no tienes reservas [Ver clases]</div>
+<div class="tabs">Inicio · Clases · Reservas · Perfil</div>
+</div>
+<div class="ph"><h2>S08 · Perfil</h2><small>HU-02, 03, 13, 15</small>
+<div class="box">Nombre / correo</div>
+<div class="box">Editar perfil →</div>
+<div class="box">Cambiar contraseña →</div>
+<div class="box">Movimientos →</div>
+<div class="box">Información y políticas →</div><div class="box">Eliminar cuenta →</div>
+<div class="box">[ Cerrar sesión ]</div>
+<div class="tabs">Inicio · Clases · Reservas · Perfil</div>
+</div>
+<div class="ph"><h2>S09 · Detalle de clase</h2><small>HU-05, 08, 10</small>
+<div class="box">[Imagen grande]</div>
+<div class="box">Ciclismo indoor · 2 créditos</div>
+<div class="box">Mar 19:00 · 45 min · Instructor ficticio</div>
+<div class="box">Cupos: 3 de 14</div>
+<div class="box">[ Reservar · 2 créditos ]</div>
+<div class="box">Llena → [ Unirme a la lista de espera ]</div>
+<div class="box">Modal: confirmar · aviso si faltan <5 h: sin reembolso</div>
+<div class="box">Sin saldo → Comprar créditos</div>
+</div>
+<div class="ph"><h2>S10 · Comprar créditos</h2><small>HU-06</small>
+<div class="box">AVISO: pago simulado, no se cobra dinero</div>
+<div class="box">( ) 1 crédito  $8,00 · 15 días</div>
+<div class="box">( ) 5 créditos $35,00 · $7,00/cr · 30 días</div>
+<div class="box">(•) 10 créditos $60,00 · $6,00/cr · 60 días</div>
+<div class="box">( ) 20 créditos $110,00 · $5,50/cr · 90 días</div>
+<div class="box">[ Confirmar pago simulado ]</div>
+</div>
+<div class="ph"><h2>S11 · Mi saldo</h2><small>HU-07</small>
+<div class="box">Total: 15 créditos</div>
+<div class="box">Lote 5 cr · vence 12 ene</div>
+<div class="box">Lote 10 cr · vence 11 feb</div>
+<div class="box">Vacío: 0 créditos [ Comprar créditos ]</div>
+</div>
+<div class="ph"><h2>S12 · Detalle de reserva</h2><small>HU-09, 10, 11</small>
+<div class="box">Pilates · mar 19:00</div>
+<div class="box">[ QR ]</div>
+<div class="box">Estado: confirmada</div>
+<div class="box">Reembolso hasta: mar 14:00</div>
+<div class="box">[ Cancelar reserva ]</div>
+<div class="box">Aviso si <5 h: no se devolverán los créditos</div>
+</div>
+<div class="ph"><h2>S13 · Cambiar contraseña</h2><small>HU-03</small>
+<div class="box">Contraseña actual [_____]</div>
+<div class="box">Nueva [_____]</div>
+<div class="box">Repetir nueva [_____]</div>
+<div class="box">[ Guardar ]</div>
+<div class="box">Mensaje: Contraseña actualizada</div>
+</div>
+<div class="ph"><h2>S14 · Editar perfil (Should)</h2><small>HU-13</small>
+<div class="box">Nombre [_______]</div>
+<div class="box">Correo (solo lectura)</div>
+<div class="box">[ Guardar ]</div>
+</div>
+<div class="ph"><h2>S15 · Movimientos (Should)</h2><small>HU-14</small>
+<div class="box">+10 compra 10 créditos · 10 dic</div>
+<div class="box">-2 reserva Ciclismo · 11 dic</div>
+<div class="box">+2 reembolso · 12 dic</div>
+<div class="box">Vacío: Aún no tienes movimientos</div>
+</div>
+<div class="ph"><h2>S16 · Información y políticas</h2><small>HU-15</small>
+<div class="box">Cómo funcionan los créditos →</div>
+<div class="box">Política de cancelación →</div>
+<div class="box">Preguntas frecuentes →</div>
+<div class="box">Términos y condiciones →</div>
+<div class="box">Política de privacidad →</div>
+<div class="box">Acerca de MyHandGym →</div>
+</div>
+<div class="ph"><h2>S17 · Documento</h2><small>HU-15</small>
+<div class="box">< Volver</div>
+<div class="box">Título del documento</div>
+<div class="box">Última actualización: 2026-12-13</div>
+<div class="box">Aviso: Proyecto académico ficticio, pago simulado</div>
+<div class="box">[ texto completo ]</div>
+</div>
+<div class="ph"><h2>S18 · Avisos</h2><small>HU-10</small>
+<div class="box">Ascendiste a Zumba mié 18:00 · se descontó 1 cr</div>
+<div class="box">Aviso: faltan <5 h, sin reembolso al cancelar</div>
+<div class="box">Perdiste el ascenso: sin saldo suficiente</div>
+<div class="box">Vacío: No tienes avisos</div>
+</div>
+<div class="ph"><h2>S19 · Eliminar cuenta</h2><small>HU-16</small><div class="box">Aviso: se borran reservas, créditos, compras y avisos. No se puede deshacer</div><div class="box">Escribe ELIMINAR [_______]</div><div class="box">[ Eliminar mi cuenta ] (desactivado hasta escribir ELIMINAR)</div><div class="box">Error del servidor: la cuenta sigue activa [Reintentar]</div></div>
+</div></body></html>

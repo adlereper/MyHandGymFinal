@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.expo/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+service-account*.json
